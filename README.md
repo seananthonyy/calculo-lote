@@ -38,3 +38,13 @@ Variáveis de ambiente (as mesmas do add-in): `token_btg_otc`, `token_fianalytic
 Fallback de dev: `.env` apontado por `CALCULO_LOTE_ENV` (aceita `B3_CALC_TOKEN`).
 
 Ajustes no topo do `.py`: `COL_*`, `MAX_WORKERS` (12), `ARQUIVO`, `TIMEOUT_SEG` (20).
+
+
+
+
+Tenho uma planilha de pendências de desenvolvimento com as colunas: Gestor, Mesa, Pendência, Descrição, Data Prevista, Status.
+
+Preciso que você:
+1. Padronize os nomes de mesa e os valores de status.
+2. Adicione a coluna "Tema", classificando cada pendência em: sistema interno, processo manual, produto novo, dados de mercado ou outros. Mostre a classificação para eu revisar.
+3. Gere um dashboard em um único arquivo HTML, com os dados embutidos, usando [bibliotecas liberadas], com: cartões de resumo, gráfico por mesa e status, gráfico por tema e tabela filtrável por mesa, tema e status.
